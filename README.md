@@ -1,124 +1,118 @@
-<div align="center">
+<p align="center">
+  <img src="./assets/vito-header.svg" alt="Vito Mecucci — Técnico en Programación y desarrollador web" width="100%">
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=200&section=header&text=Vito%20Mecucci&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Desarrollador%20Web%20%7C%20Técnico%20en%20Programación&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
+<p align="center">
+  <a href="mailto:vitomecucci@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0B171C?style=for-the-badge&logo=gmail&logoColor=D9F99D" alt="Email"></a>
+  <a href="https://linkedin.com/in/vitomecucci"><img src="https://img.shields.io/badge/LINKEDIN-0B171C?style=for-the-badge&logo=linkedin&logoColor=6EE7B7" alt="LinkedIn"></a>
+  <a href="https://github.com/vitomecucci?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIOS-0B171C?style=for-the-badge&logo=github&logoColor=F2F8F5" alt="Repositorios"></a>
+</p>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2563EB&center=true&vCenter=true&width=600&lines=Hola+mundo%2C+soy+Vito+%F0%9F%91%8B;Estudiante+de+Programaci%C3%B3n+%F0%9F%8E%93;Desarrollador+Web+Freelance+%F0%9F%92%BB;Apasionado+por+la+tecnolog%C3%ADa+%F0%9F%9A%80;Siempre+aprendiendo+algo+nuevo+%F0%9F%93%9A" alt="Typing SVG" />
-</a>
+## Perfil
 
-<br/>
-
-[![Email](https://img.shields.io/badge/vitomecucci@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vitomecucci@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vitomecucci)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vitomecucci)
-![Buenos Aires](https://img.shields.io/badge/Buenos%20Aires%2C%20Argentina-🇦🇷-1A3A5C?style=for-the-badge)
-
-</div>
-
----
-
-## 🧑‍💻 Sobre mí
+Soy **Técnico en Programación** y desarrollador web de **Saladillo, Buenos Aires**. Me gusta convertir necesidades concretas en herramientas digitales claras y útiles. Busco mi primera oportunidad en una empresa de tecnología para seguir aprendiendo y aportar a un equipo de desarrollo.
 
 ```js
 const vito = {
-  formación:    "Tecnicatura en Programación — 7.º año (egresando 2026)",
-  experiencia:  ["Desarrollo Web Freelance", "Servicio Técnico Informático"],
-  intereses:    ["Backend", "Web Development", "Bases de datos", "Open Source"],
-  aprendiendo:  ["React", "Node.js", "APIs REST"],
-  objetivo:     "Conseguir mi primera experiencia en una empresa de tecnología 🚀",
+  rol: "Técnico en Programación · Desarrollador web",
+  ubicación: "Saladillo, Buenos Aires, Argentina",
+  formación: "EEST N.º 1 Gral. Savio (egreso 2026) · Licenciatura en Informática UNLP (ingreso 2027)",
+  experiencia: ["Pasantía en Petfood Saladillo", "Desarrollo web freelance", "Servicio técnico informático"],
+  intereses: ["Backend", "Desarrollo web", "Bases de datos", "Open source"],
+  aprendiendo: ["React", "Node.js", "APIs REST"],
+  objetivo: "Conseguir mi primera experiencia en una empresa de tecnología",
 };
 ```
 
+## Proyectos seleccionados
+
+| Proyecto | Qué hace | Tecnologías / demo |
+|:--|:--|:--|
+| [**PediTuCiudad** ↗](https://pedituciudad.vercel.app) | Marketplace gastronómico por ciudad: menú, pedidos y pagos online con Mercado Pago. | `Next.js 16` · `Supabase` · [Demo](https://pedituciudad.vercel.app) |
+| [**Ya Voy** ↗](https://ya-voy-eta.vercel.app) | Aplicación web de mandados en bici en Saladillo: registro, sesión y flujo de pedidos. | Web app · [Demo](https://ya-voy-eta.vercel.app) |
+| [**Sistema de Proyectos · HCD Saladillo** ↗](https://hcdsaladillo.gob.ar/proyectos/) | Listado y seguimiento de proyectos legislativos, con altas, filtros y novedades. | `PHP` · `MySQL` · [Demo](https://hcdsaladillo.gob.ar/proyectos/) |
+| **Control de accesos · Petfood Saladillo** | Sistema interno de entrada y salida de empleados y camiones, novedades y control de turnos. | `PHP` · `MySQL` · Uso interno |
+| [**Calculadora PWA** ↗](https://vitomecucci.github.io/calculadora/) | Calculadora con operaciones básicas, preview en tiempo real y uso offline; instalable en celular. | `HTML` · `CSS` · `JavaScript` · [Demo](https://vitomecucci.github.io/calculadora/) |
+| [**Goju Ryu Karate-Do · OGKK** ↗](https://vitomecucci.github.io/goju-ryu-ogkk/) | Sitio sobre el estilo, su historia, katas, linaje y organización OGKK. | `HTML` · `CSS` · `JavaScript` · [Demo](https://vitomecucci.github.io/goju-ryu-ogkk/) |
+| [**Dojo Godai** ↗](https://dojogodai.netlify.app) | Sitio web para una academia de artes marciales. | `HTML` · `CSS` · `JavaScript` · [Ver sitio](https://dojogodai.netlify.app) |
+| [**Servicio Express** ↗](https://servicioexpress.netlify.app) | Sitio web para servicio técnico informático. | `HTML` · `CSS` · `JavaScript` · [Ver sitio](https://servicioexpress.netlify.app) |
+| [**PWS Desarrollo** ↗](https://pws-desarrollo.netlify.app) | Sitios web y software a medida para negocios. | Desarrollo web · [Ver sitio](https://pws-desarrollo.netlify.app) |
+| **Páginas Web Saladillo** | Portfolio de diseños y ejemplos de sitios para negocios, en varios estilos. | `HTML` · `CSS` · `JavaScript` · Demo actualmente fuera de línea |
+
+## Experiencia
+
+### Pasantía en programación · Petfood Saladillo
+**Primer semestre de 2026**
+
+- Desarrollo del sistema interno de control de accesos de empleados y camiones con **PHP y MySQL**.
+- Desarrollo de una cartelera digital interna para publicar noticias y notificaciones.
+
+### Desarrollo web freelance · 2023–actualidad
+
+- Diseño y desarrollo de sitios web para clientes.
+- Implementación de bases de datos para gestión de información.
+- Creación de sistemas web para optimizar procesos de negocio.
+
+### Servicio técnico informático · 2022–actualidad
+
+- Reparación y mantenimiento de computadoras.
+- Optimización de sistemas operativos.
+- Diagnóstico de hardware y software.
+
+## Tecnologías
+
+<p>
+  <img src="https://img.shields.io/badge/FRONTEND-18372D?style=flat-square&labelColor=10231F" alt="Frontend">
+  <img src="https://img.shields.io/badge/HTML-65A30D?style=flat-square&logo=html5&logoColor=white" alt="HTML">
+  <img src="https://img.shields.io/badge/CSS-65A30D?style=flat-square&logo=css3&logoColor=white" alt="CSS">
+  <img src="https://img.shields.io/badge/Bootstrap-65A30D?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap">
+  <img src="https://img.shields.io/badge/JavaScript-65A30D?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
+  <img src="https://img.shields.io/badge/TypeScript-65A30D?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/React-65A30D?style=flat-square&logo=react&logoColor=white" alt="React">
+  <img src="https://img.shields.io/badge/Next.js-65A30D?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
+</p>
+<p>
+  <img src="https://img.shields.io/badge/BACKEND_&_DATOS-18372D?style=flat-square&labelColor=10231F" alt="Backend y datos">
+  <img src="https://img.shields.io/badge/PHP-0F766E?style=flat-square&logo=php&logoColor=white" alt="PHP">
+  <img src="https://img.shields.io/badge/Python-0F766E?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/C++-0F766E?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
+  <img src="https://img.shields.io/badge/SQL-0F766E?style=flat-square&logo=databricks&logoColor=white" alt="SQL">
+  <img src="https://img.shields.io/badge/MySQL-0F766E?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/Supabase-0F766E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase">
+</p>
+<p>
+  <img src="https://img.shields.io/badge/TOOLS-18372D?style=flat-square&labelColor=10231F" alt="Herramientas">
+  <img src="https://img.shields.io/badge/Git-334155?style=flat-square&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-334155?style=flat-square&logo=github&logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/GitLab-334155?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab">
+  <img src="https://img.shields.io/badge/VS_Code-334155?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code">
+  <img src="https://img.shields.io/badge/Vercel-334155?style=flat-square&logo=vercel&logoColor=white" alt="Vercel">
+  <img src="https://img.shields.io/badge/Supabase-334155?style=flat-square&logo=supabase&logoColor=white" alt="Supabase">
+</p>
+
+**IA:** ChatGPT · Claude · OpenCode  
+**Ofimática:** Excel · Word · PowerPoint  
+**Idiomas:** Inglés básico / intermedio
+
+## Formación
+
+- **Técnico en Programación** — EEST N.º 1 “General Savio”, Saladillo · egreso 2026.
+- **Licenciatura en Informática** — Universidad Nacional de La Plata · en proceso de ingreso para 2027.
+
+## GitHub
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=vitomecucci&show_icons=true&theme=transparent&hide_border=true&title_color=a3e635&icon_color=6ee7b7&text_color=c5d8d2&bg_color=0A1720&locale=es" height="165" alt="Estadísticas de GitHub">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vitomecucci&layout=compact&theme=transparent&hide_border=true&title_color=a3e635&text_color=c5d8d2&bg_color=0A1720&locale=es" height="165" alt="Lenguajes más usados">
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vitomecucci&theme=transparent&hide_border=true&ring=a3e635&fire=fb923c&currStreakLabel=6ee7b7&sideLabels=c5d8d2&dates=8ba8a1&background=0A1720" width="500" alt="Racha de contribuciones">
+</p>
+
 ---
 
-## 🛠️ Stack Tecnológico
-
-**Frontend**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-**Backend**
-
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-
-**Bases de datos**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=databricks&logoColor=white)
-
-**Herramientas**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-
----
-
-## 📂 Proyectos Destacados
-
-<div align="center">
-
-| Proyecto | Descripción | Tecnologías | Demo |
-|----------|-------------|-------------|------|
-| 🌐 **Páginas Web Saladillo** | Portfolio de demos y ejemplos de sitios web para negocios — varios diseños y estilos | HTML · CSS · JS | [▶ Ver sitio](https://paginaswebsaladillo.netlify.app) |
-| 🥋 **Dojo Godai** | Sitio web para academia de artes marciales | HTML · CSS · JS | [▶ Ver sitio](https://dojogodai.netlify.app) |
-| 🚗 **Servicio Express** | Sitio web para negocio de servicios | HTML · CSS · JS | [▶ Ver sitio](https://servicioexpress.netlify.app) |
-
-</div>
-
----
-
-## 💼 Experiencia
-
-### 🌐 Desarrollo Web Freelance *(2023 – Presente)*
-- Diseño y desarrollo de sitios web para clientes reales
-- Implementación de bases de datos para gestión de información
-- Creación de sistemas web para optimizar procesos de negocio
-
-### 🔧 Servicio Técnico Informático *(2022 – Presente)*
-- Reparación y mantenimiento de computadoras
-- Optimización de sistemas operativos
-- Diagnóstico de hardware y software
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=vitomecucci&show_icons=true&theme=tokyonight&hide_border=true&locale=es&count_private=true" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vitomecucci&layout=compact&theme=tokyonight&hide_border=true&locale=es" height="165"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=vitomecucci&theme=tokyonight&hide_border=true&locale=es" width="500"/>
-
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-![Trophies](https://github-profile-trophy.vercel.app/?username=vitomecucci&theme=tokyonight&no-frame=true&row=1&column=6)
-
-</div>
-
----
-
-<div align="center">
-
-### 📫 ¿Hablamos?
-
-**Estoy abierto a oportunidades laborales, colaboraciones y proyectos interesantes.**
-
-[![Email](https://img.shields.io/badge/Escribime%20un%20email-2563EB?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vitomecucci@gmail.com)
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f172a&height=120&section=footer" width="100%"/>
-
-</div>
+<p align="center">
+  <strong>Estoy abierto a oportunidades laborales, colaboraciones y proyectos interesantes.</strong><br><br>
+  <a href="mailto:vitomecucci@gmail.com">Escribime por email</a> · <a href="https://linkedin.com/in/vitomecucci">Conectemos en LinkedIn</a>
+</p>

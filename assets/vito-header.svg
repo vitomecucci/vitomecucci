@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Vito Mecucci — Desarrollador web</title>
+  <desc id="desc">Encabezado original en tonos oscuros y verdes, con el nombre, perfil profesional y una ilustración abstracta de código.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1720"/>
+      <stop offset="0.58" stop-color="#102a2b"/>
+      <stop offset="1" stop-color="#153c32"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a3e635"/>
+      <stop offset="1" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#172b32"/>
+      <stop offset="1" stop-color="#0d2028"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#b8f3d0" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="14" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="340" rx="26" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="26" fill="url(#grid)"/>
+  <circle cx="1025" cy="48" r="170" fill="#34d399" opacity=".07"/>
+  <circle cx="1100" cy="318" r="210" fill="#a3e635" opacity=".045"/>
+  <path d="M0 292C205 264 304 344 496 318s312-87 704-30" fill="none" stroke="#6ee7b7" stroke-opacity=".12" stroke-width="2"/>
+  <rect x="52" y="48" width="5" height="244" rx="2.5" fill="url(#accent)"/>
+  <text x="82" y="91" fill="#a3e635" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3.2">SALADILLO · BUENOS AIRES · ARGENTINA</text>
+  <text x="78" y="163" fill="#f2f8f5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="58" font-weight="750" letter-spacing="-1.7">Vito Mecucci</text>
+  <text x="82" y="205" fill="#c5d8d2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" font-weight="500">Técnico en Programación  <tspan fill="#6ee7b7">·</tspan>  Desarrollador web</text>
+  <rect x="82" y="237" width="254" height="38" rx="19" fill="#a3e635" fill-opacity=".11" stroke="#a3e635" stroke-opacity=".42"/>
+  <circle cx="103" cy="256" r="5" fill="#a3e635" filter="url(#glow)"/>
+  <text x="119" y="261" fill="#d9f99d" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="650" letter-spacing=".7">WEB · DATOS · SOLUCIONES</text>
+  <g transform="translate(755 67)">
+    <rect x="0" y="0" width="365" height="202" rx="18" fill="url(#panel)" stroke="#8ed8b5" stroke-opacity=".27"/>
+    <path d="M0 48h365" stroke="#8ed8b5" stroke-opacity=".18"/>
+    <circle cx="24" cy="24" r="5" fill="#fb7185" opacity=".9"/>
+    <circle cx="43" cy="24" r="5" fill="#fbbf24" opacity=".9"/>
+    <circle cx="62" cy="24" r="5" fill="#a3e635" opacity=".95"/>
+    <text x="91" y="29" fill="#8ba8a1" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12">vito.dev / perfil</text>
+    <text x="28" y="88" fill="#9caeb0" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14">const</text>
+    <text x="78" y="88" fill="#a3e635" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14">enfoque</text>
+    <text x="147" y="88" fill="#cbd5d1" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14">=</text>
+    <text x="166" y="88" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14">"crear y aprender";</text>
+    <text x="28" y="124" fill="#9caeb0" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14">stack</text>
+    <text x="78" y="124" fill="#cbd5d1" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14">{</text>
+    <text x="98" y="151" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14">React · Next.js · PHP</text>
+    <text x="98" y="177" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14">MySQL · TypeScript</text>
+    <text x="78" y="198" fill="#cbd5d1" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14">}</text>
+  </g>
+  <path d="M731 117h-35v83h35" fill="none" stroke="url(#accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".85"/>
+  <circle cx="715" cy="110" r="4" fill="#a3e635"/>
+  <circle cx="721" cy="215" r="3" fill="#6ee7b7"/>
+  <text x="755" y="304" fill="#a7c5bb" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" letter-spacing="1.5">CÓDIGO CON PROPÓSITO</text>
+</svg>
